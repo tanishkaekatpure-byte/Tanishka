@@ -43,4 +43,5 @@ It motivates me to create more free content for you.
 - ✅ Dashboard
 
 ---
-
+## Maintained By
+Tanishka Ekatpure
